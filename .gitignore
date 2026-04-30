@@ -1,0 +1,7 @@
+# Keil uVision ignores
+Objects/
+Listings/
+DebugConfig/
+*.uvguix.*
+*.bak
+*.dep
